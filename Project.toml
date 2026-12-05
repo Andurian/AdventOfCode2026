@@ -1,4 +1,14 @@
+name = "AoC2026"
+uuid = "599e2790-e14e-437b-9a8f-2635a3d78abd"
+version = "0.1.0"
+authors = ["Andurian <Devon.Cornwall@web.de>"]
+
 [deps]
 ArgParse = "c7e460c6-2fb9-53a9-8c5b-16f535851c63"
-Pipe = "b98c9c47-44ae-5843-9183-064241ee97a0"
+Revise = "295af30f-e4ad-537b-8983-00126c2a3abe"
 StatsBase = "2913bbd2-ae8a-5f71-8c99-4fb6c76f3a91"
+
+[compat]
+ArgParse = "1.2.0"
+Revise = "3.18.0"
+StatsBase = "0.34.14"

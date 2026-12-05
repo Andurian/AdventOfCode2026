@@ -1,14 +1,4 @@
-using ArgParse
-
-function parseCommandLine()
-    s = ArgParseSettings()
-    @add_arg_table s begin
-        "input"
-        help = "The input path to the puzzle file"
-        required = true
-    end
-    return parse_args(s)
-end
+using AoC2026
 
 const waypoints = "roygbv"
 
@@ -36,6 +26,6 @@ function task02(data)
     return task01(newdata)
 end
 
-data = "r" * strip(read(parseCommandLine()["input"], String))
+data = "r" * strip(readAoCInput())
 println("Day 02 Task 01: $(task01(data))")
 println("Day 02 Task 02: $(task02(data))")

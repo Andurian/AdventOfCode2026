@@ -33,3 +33,5 @@ JuliaLocalPreferences.toml
 
 # Do not include custom puzzle text
 input/
+
+.vscode/

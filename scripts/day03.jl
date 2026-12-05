@@ -1,16 +1,4 @@
-using ArgParse
-
-function parseCommandLine()
-    s = ArgParseSettings()
-    @add_arg_table s begin
-        "input"
-        help = "The input path to the puzzle file"
-        required = true
-    end
-    return parse_args(s)
-end
-
-readString(filename) = read(filename, String)
+using AoC2026
 
 function task01(forest)
     squares = 0
@@ -60,7 +48,7 @@ function task02(forest)
 end
 
 # Build a 2D Matrix from string input while preserving row/col positions of cells
-data = parseCommandLine()["input"] |> readString |> split .|> collect .|> permutedims |> rows -> reduce(vcat, rows)
+data = readAoCInput() |> split .|> collect .|> permutedims |> rows -> reduce(vcat, rows)
 
 println("Day 03 Task 01: $(task01(data))")
 println("Day 03 Task 02: $(task02(data))")
