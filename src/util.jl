@@ -12,3 +12,8 @@ end
 
 readString(filename) = read(filename, String)
 readAoCInput() = parseCommandLine()["input"] |> readString
+
+function inspect(thing)
+    show(stdout, "text/plain", thing)
+    println()
+end
